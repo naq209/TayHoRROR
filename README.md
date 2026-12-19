@@ -22,14 +22,17 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 | | |
 |---|---|
 | ![Đống đổ nát giữa sân trường](anh/san-truong.jpg) | ![Cầm viên đá, ngắm chỗ ném để dụ quỷ](anh/nem-da.jpg) |
+| ![Bạn bị nhốt sau song sắt ở phòng kỷ luật](anh/phong-ky-luat.jpg) | ![Kho hồ sơ trong tòa hiệu bộ](anh/kho-ho-so.jpg) |
 | ![Con quỷ trong ánh đèn pin](anh/quy.jpg) | ![Phòng học từng bị cháy](anh/phong-chay.jpg) |
 | ![Điểm danh giữa đêm](anh/diem-danh.jpg) | ![Câu đố tủ điện cho hai người](anh/cau-do-tu-dien.jpg) |
 
 ## Có gì trong game
 
 - **Mỗi đêm một kiểu.** Đồ vật đổi chỗ mỗi ván. Có đêm loa gọi điểm danh: cả nhóm phải vào đúng phòng và ngồi xuống trước khi hết giờ. Có đêm tủ điện thiếu bình, phải đi tìm rồi khiêng về. Có đêm gió cuốn hết đồ ra bốn góc sân.
-- **Cả ngôi trường là chỗ chơi.** Ba dãy lớp, sân lớn, sân bóng, sân sau đều có thứ phải tìm. Nấp sau mảng tường đổ, chui ống cống, tránh giẫm lên kính vỡ.
+- **Cả ngôi trường là chỗ chơi.** Ba dãy lớp, tòa hiệu bộ, sân lớn, sân bóng, sân sau đều có thứ phải tìm. Nấp sau mảng tường đổ, chui ống cống, tránh giẫm lên kính vỡ.
 - **Dụ quỷ đi chỗ khác.** Nhặt gạch đá, ngắm rồi ném: nó mò tới đúng chỗ đá rơi. Đánh trống trường hay gõ kẻng thì nó chạy tới từ bất cứ đâu, nên đánh xong phải đi ngay.
+- **Cứu bạn bị bắt.** Lần đầu bị bắt, bạn bị nhốt ở phòng kỷ luật trong tòa hiệu bộ. Đồng đội phải tìm chùm chìa rồi tới mở khóa. Đập cửa thì bạn bè nghe, mà con quỷ cũng nghe. Bị bắt lần hai là hết.
+- **Mỗi đêm nó một tính nết.** Thính tai, tinh mắt, hay rình hoặc nóng nảy. Tự nhận ra, hoặc tìm sổ trực đêm trong phòng hiệu trưởng.
 - **Câu đố cần nói chuyện với nhau.** Sơ đồ của tủ điện này dán ở tủ kia. Hai người đọc cho nhau rồi cùng gạt.
 - **Con quỷ nghe được mic của bạn.** Nói to hay chạy đều kéo nó tới. Trốn tủ, gầm bàn, sau rèm, trong ống cống, rồi nín thở. Dùng mãi một chỗ thì nó sẽ nhớ.
 - **Ba lối ra.** Cổng trước, rào sau, và một cách để câu chuyện thật sự kết thúc.
