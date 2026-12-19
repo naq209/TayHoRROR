@@ -21,6 +21,7 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 
 | | |
 |---|---|
+| ![Sân trong ban đêm ở mức đồ họa Điện ảnh](anh/dien-anh-san.jpg) | ![Con quỷ cuối hành lang ở mức đồ họa Điện ảnh](anh/dien-anh-quy.jpg) |
 | ![Đống đổ nát giữa sân trường](anh/san-truong.jpg) | ![Cầm viên đá, ngắm chỗ ném để dụ quỷ](anh/nem-da.jpg) |
 | ![Bạn bị nhốt sau song sắt ở phòng kỷ luật](anh/phong-ky-luat.jpg) | ![Kho hồ sơ trong tòa hiệu bộ](anh/kho-ho-so.jpg) |
 | ![Con quỷ trong ánh đèn pin](anh/quy.jpg) | ![Phòng học từng bị cháy](anh/phong-chay.jpg) |
@@ -37,7 +38,7 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 - **Con quỷ nghe được mic của bạn.** Nói to hay chạy đều kéo nó tới. Trốn tủ, gầm bàn, sau rèm, trong ống cống, rồi nín thở. Dùng mãi một chỗ thì nó sẽ nhớ.
 - **Ba lối ra.** Cổng trước, rào sau, và một cách để câu chuyện thật sự kết thúc.
 - **Bốn mức độ khó**, từ *Học sinh mới* tới *Ác mộng*. Chơi một mình thì câu đố tự đổi cho vừa sức.
-- **Năm mức đồ họa**, có mức cho máy dùng card onboard.
+- **Sáu mức đồ họa**, có mức cho máy dùng card onboard. Mức *Điện ảnh* dành cho card rời khỏe (RTX 2060 trở lên hoặc tương đương): sương bắt ánh đèn pin, sàn ướt soi bóng, bóng đổ mềm.
 
 ## Tải và chơi
 
