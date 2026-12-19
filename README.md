@@ -21,14 +21,17 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 
 | | |
 |---|---|
+| ![Đống đổ nát giữa sân trường](anh/san-truong.jpg) | ![Cầm viên đá, ngắm chỗ ném để dụ quỷ](anh/nem-da.jpg) |
 | ![Con quỷ trong ánh đèn pin](anh/quy.jpg) | ![Phòng học từng bị cháy](anh/phong-chay.jpg) |
 | ![Điểm danh giữa đêm](anh/diem-danh.jpg) | ![Câu đố tủ điện cho hai người](anh/cau-do-tu-dien.jpg) |
 
 ## Có gì trong game
 
-- **Mỗi đêm một kiểu.** Đồ vật đổi chỗ mỗi ván. Có đêm loa gọi điểm danh: cả nhóm phải vào đúng phòng và ngồi xuống trước khi hết giờ. Có đêm tủ điện thiếu bình, phải đi tìm rồi khiêng về.
+- **Mỗi đêm một kiểu.** Đồ vật đổi chỗ mỗi ván. Có đêm loa gọi điểm danh: cả nhóm phải vào đúng phòng và ngồi xuống trước khi hết giờ. Có đêm tủ điện thiếu bình, phải đi tìm rồi khiêng về. Có đêm gió cuốn hết đồ ra bốn góc sân.
+- **Cả ngôi trường là chỗ chơi.** Ba dãy lớp, sân lớn, sân bóng, sân sau đều có thứ phải tìm. Nấp sau mảng tường đổ, chui ống cống, tránh giẫm lên kính vỡ.
+- **Dụ quỷ đi chỗ khác.** Nhặt gạch đá, ngắm rồi ném: nó mò tới đúng chỗ đá rơi. Đánh trống trường hay gõ kẻng thì nó chạy tới từ bất cứ đâu, nên đánh xong phải đi ngay.
 - **Câu đố cần nói chuyện với nhau.** Sơ đồ của tủ điện này dán ở tủ kia. Hai người đọc cho nhau rồi cùng gạt.
-- **Con quỷ nghe được mic của bạn.** Nói to hay chạy đều kéo nó tới. Trốn tủ, gầm bàn, sau rèm, rồi nín thở. Dùng mãi một chỗ thì nó sẽ nhớ.
+- **Con quỷ nghe được mic của bạn.** Nói to hay chạy đều kéo nó tới. Trốn tủ, gầm bàn, sau rèm, trong ống cống, rồi nín thở. Dùng mãi một chỗ thì nó sẽ nhớ.
 - **Ba lối ra.** Cổng trước, rào sau, và một cách để câu chuyện thật sự kết thúc.
 - **Bốn mức độ khó**, từ *Học sinh mới* tới *Ác mộng*. Chơi một mình thì câu đố tự đổi cho vừa sức.
 - **Năm mức đồ họa**, có mức cho máy dùng card onboard.
@@ -62,7 +65,7 @@ Không phải mở cổng router. Ai chung Wi-Fi thì phòng tự hiện trong d
 | `W` `A` `S` `D` | Đi | `F` | Đèn pin |
 | `Shift` | Chạy | `G` | Đèn chớp |
 | `Ctrl` | Nín thở | `B` | Thay pin |
-| `E` | Dùng, nhặt, mở cửa | `Q` | Ném đá |
+| `E` | Dùng, nhặt, mở cửa | `Q` | Ném đá (giữ để ngắm) |
 | `R` | Đọc | `X` | Chèn cửa |
 | `C` | Trốn | `J` | Sổ tay |
 | `T` | Giữ để nói | `H` | Dẫn đường |
