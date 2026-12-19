@@ -27,6 +27,14 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 | ![Con quỷ trong ánh đèn pin](anh/quy.jpg) | ![Phòng học từng bị cháy](anh/phong-chay.jpg) |
 | ![Lê Anh Đức đứng giữa hành lang](anh/le-anh-duc.jpg) | ![Cầu thang lên tầng 2](anh/cau-thang.jpg) |
 | ![Điểm danh giữa đêm](anh/diem-danh.jpg) | ![Câu đố tủ điện cho hai người](anh/cau-do-tu-dien.jpg) |
+| ![Bùa Dương Tộc Mần ngay trong cổng](anh/bua-duong-toc-man.png) | ![Bùa đã dán lên cửa A304](anh/a304.png) |
+
+## Mới trong bản 1.9.0
+
+- **Quỷ lần theo tiếng chân.** Giữ Ctrl để đi chậm, thả ra để đi bộ hoặc giữ Shift để chạy. Tầm nghe cơ bản lần lượt là 2, 7 và 18 m. Nếu chỉ nghe tiếng, quỷ sẽ tìm quanh nơi bạn vừa đi qua.
+- **Bùa Dương Tộc Mần.** Trong đêm của Minh, nhấn E nhặt bùa ngay trong cổng. Bất kỳ ai trong đội cũng có thể nhấn E dán bùa lên cửa A304 ở tầng 3. Minh bị giữ chân 60 giây rồi ngã xuống 3 giây.
+- **Chuông trấn.** Nhặt ngoài cửa A101. Khi thấy Minh trong vòng 9 m, nhấn K để làm choáng 5 giây. Cả đội chỉ dùng mỗi món một lần.
+- Cảnh bị bắt chuyển nhanh sang cận mặt. Bật giảm chuyển động nếu bạn muốn tránh cú hù này.
 
 ## Có gì trong game
 
@@ -59,6 +67,8 @@ Chỉ cần tải một lần. Mỗi lần mở, game tự tìm và cài bản m
 
 ## Chơi cùng bạn
 
+Cả nhóm cần cập nhật lên **1.9.0** để chơi cùng nhau. Muốn chơi trên máy chủ chung, chọn **Chơi cùng bạn → Vào phòng máy chủ** rồi bấm **Sẵn sàng**. Để mở phòng riêng, làm theo các bước dưới đây.
+
 1. Một người bấm **Chơi cùng bạn > Mở phòng**, để kiểu *Qua Internet*. Nên đặt mật khẩu.
 2. Gửi mã phòng 6 chữ cho bạn bè.
 3. Mọi người nhập mã, bấm **Vào**, rồi bấm **Sẵn sàng**.
@@ -71,7 +81,8 @@ Không phải mở cổng router. Ai chung Wi-Fi thì phòng tự hiện trong d
 |---|---|---|---|
 | `W` `A` `S` `D` | Đi | `F` | Đèn pin |
 | `Shift` | Chạy | `G` | Đèn chớp |
-| `Ctrl` | Nín thở | `B` | Thay pin |
+| Giữ `Ctrl` | Đi chậm | `B` | Thay pin |
+| Giữ `Alt` | Nín thở | `K` | Rung chuông trấn |
 | `E` | Dùng, nhặt, mở cửa | `Q` | Ném đá (giữ để ngắm) |
 | `R` | Đọc | `X` | Chèn cửa |
 | `C` | Trốn | `J` | Sổ tay |
