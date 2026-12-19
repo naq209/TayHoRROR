@@ -25,10 +25,13 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 | ![Đống đổ nát giữa sân trường](anh/san-truong.jpg) | ![Cầm viên đá, ngắm chỗ ném để dụ quỷ](anh/nem-da.jpg) |
 | ![Bạn bị nhốt sau song sắt ở phòng kỷ luật](anh/phong-ky-luat.jpg) | ![Kho hồ sơ trong tòa hiệu bộ](anh/kho-ho-so.jpg) |
 | ![Con quỷ trong ánh đèn pin](anh/quy.jpg) | ![Phòng học từng bị cháy](anh/phong-chay.jpg) |
+| ![Lê Anh Đức đứng giữa hành lang](anh/le-anh-duc.jpg) | ![Cầu thang lên tầng 2](anh/cau-thang.jpg) |
 | ![Điểm danh giữa đêm](anh/diem-danh.jpg) | ![Câu đố tủ điện cho hai người](anh/cau-do-tu-dien.jpg) |
 
 ## Có gì trong game
 
+- **Hai con quỷ, hai câu chuyện.** *Đêm của Quang Nhật Minh* là tìm đồ, mở cổng, giải câu đố. *Đêm của Lê Anh Đức* chơi khác hẳn: nó chỉ ghim một người mỗi lúc, càng ghim lâu càng nhanh. Xé một trang sổ nói xấu là nó quay sang bạn, nên xé đúng lúc thì cứu được đồng đội. Có hai kết thúc.
+- **Bốn tầng lầu.** Cầu thang ở hai đầu mỗi dãy, cầu nối giữa các dãy trên cao. Tầng trên tối hơn, nhiều đồ hơn, và nó cũng biết leo cầu thang.
 - **Mỗi đêm một kiểu.** Đồ vật đổi chỗ mỗi ván. Có đêm loa gọi điểm danh: cả nhóm phải vào đúng phòng và ngồi xuống trước khi hết giờ. Có đêm tủ điện thiếu bình, phải đi tìm rồi khiêng về. Có đêm gió cuốn hết đồ ra bốn góc sân.
 - **Cả ngôi trường là chỗ chơi.** Ba dãy lớp, tòa hiệu bộ, sân lớn, sân bóng, sân sau đều có thứ phải tìm. Nấp sau mảng tường đổ, chui ống cống, tránh giẫm lên kính vỡ.
 - **Dụ quỷ đi chỗ khác.** Nhặt gạch đá, ngắm rồi ném: nó mò tới đúng chỗ đá rơi. Đánh trống trường hay gõ kẻng thì nó chạy tới từ bất cứ đâu, nên đánh xong phải đi ngay.
@@ -36,15 +39,15 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 - **Mỗi đêm nó một tính nết.** Thính tai, tinh mắt, hay rình hoặc nóng nảy. Tự nhận ra, hoặc tìm sổ trực đêm trong phòng hiệu trưởng.
 - **Câu đố cần nói chuyện với nhau.** Sơ đồ của tủ điện này dán ở tủ kia. Hai người đọc cho nhau rồi cùng gạt.
 - **Con quỷ nghe được mic của bạn.** Nói to hay chạy đều kéo nó tới. Trốn tủ, gầm bàn, sau rèm, trong ống cống, rồi nín thở. Dùng mãi một chỗ thì nó sẽ nhớ.
-- **Ba lối ra.** Cổng trước, rào sau, và một cách để câu chuyện thật sự kết thúc.
+- **Ba lối ra trong đêm của Minh.** Cổng trước, rào sau, và một cách để câu chuyện thật sự kết thúc.
 - **Bốn mức độ khó**, từ *Học sinh mới* tới *Ác mộng*. Chơi một mình thì câu đố tự đổi cho vừa sức.
 - **Sáu mức đồ họa**, có mức cho máy dùng card onboard. Mức *Điện ảnh* dành cho card rời khỏe (RTX 2060 trở lên hoặc tương đương): sương bắt ánh đèn pin, sàn ướt soi bóng, bóng đổ mềm.
 
 ## Tải và chơi
 
 1. Tải [**TayHORROR.zip**](../../releases/latest/download/TayHORROR.zip).
-2. **Giải nén cả thư mục**. File `.dll` phải nằm cạnh file exe.
-3. Mở `TayHORROR.exe`. Nên đeo tai nghe.
+2. Giải nén. Bên trong là **một thư mục `TayHORROR`**, để ở đâu cũng được, nhưng đừng tách các file trong đó ra.
+3. Mở `TayHORROR.exe` trong thư mục. Nên đeo tai nghe.
 
 Chỉ cần tải một lần. Mỗi lần mở, game tự tìm và cài bản mới.
 
@@ -79,7 +82,7 @@ Không phải mở cổng router. Ai chung Wi-Fi thì phòng tự hiện trong d
 
 ## Cảnh báo nội dung
 
-Game có hình ảnh nhấp nháy, cảnh hù dọa, có nhắc tới áp lực học hành và cái chết của một học sinh. Có thể giảm nhấp nháy và rung trong Cài đặt. Câu chuyện, ngôi trường và mọi nhân vật đều hư cấu.
+Game có hình ảnh nhấp nháy, cảnh hù dọa, có nhắc tới áp lực học hành, bắt nạt và cái chết của học sinh. Có thể giảm nhấp nháy và rung trong Cài đặt. Câu chuyện, ngôi trường và mọi nhân vật đều hư cấu.
 
 Nếu bạn hoặc ai đó quanh bạn đang kiệt sức vì chuyện học, hãy nói với một người mà bạn tin. Ở Việt Nam có thể gọi **111**, tổng đài quốc gia bảo vệ trẻ em, miễn phí và trực suốt ngày đêm.
 
@@ -95,4 +98,4 @@ Trang này chỉ có bản chơi, không kèm mã nguồn.
 
 ---
 
-<sub>**English:** TayHoRROR is a free 1–4 player co-op survival horror game set in an abandoned Vietnamese school. Windows 64-bit, Vietnamese language only. Download the zip above, extract the whole folder and run `TayHORROR.exe`.</sub>
+<sub>**English:** TayHoRROR is a free 1–4 player co-op survival horror game set in an abandoned Vietnamese school. Windows 64-bit, Vietnamese language only. Download the zip above, extract it and run `TayHORROR.exe` inside the `TayHORROR` folder.</sub>
