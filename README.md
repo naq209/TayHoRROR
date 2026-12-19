@@ -1,0 +1,91 @@
+<div align="center">
+
+<img src="anh/banner.jpg" alt="TayHoRROR: ERROR 404" width="820">
+
+# TayHoRROR: Tiết học cuối cùng
+
+**Game kinh dị sinh tồn trong một ngôi trường Việt Nam bỏ hoang. Chơi một mình hoặc nhóm tới 4 người.**
+
+[![Tải game](https://img.shields.io/badge/T%E1%BA%A2I_GAME-Windows-b3261e?style=for-the-badge)](../../releases/latest/download/TayHORROR.zip)
+
+![Nền tảng](https://img.shields.io/badge/Windows-64--bit-555)
+![Người chơi](https://img.shields.io/badge/ng%C6%B0%E1%BB%9Di_ch%C6%A1i-1--4-555)
+![Ngôn ngữ](https://img.shields.io/badge/ti%E1%BA%BFng_Vi%E1%BB%87t-555)
+![Giá](https://img.shields.io/badge/mi%E1%BB%85n_ph%C3%AD-555)
+
+</div>
+
+Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ. Đêm nay, 23:50, có người bật đèn ở dãy C. Bạn vào để xem ai vẫn còn ở lại lớp, và khi quay ra thì cổng đã bị đóng.
+
+<img src="anh/nhom.jpg" alt="Nhóm bốn người trong hành lang, con quỷ ở cuối dãy">
+
+| | |
+|---|---|
+| ![Con quỷ trong ánh đèn pin](anh/quy.jpg) | ![Phòng học từng bị cháy](anh/phong-chay.jpg) |
+| ![Điểm danh giữa đêm](anh/diem-danh.jpg) | ![Câu đố tủ điện cho hai người](anh/cau-do-tu-dien.jpg) |
+
+## Có gì trong game
+
+- **Mỗi đêm một kiểu.** Đồ vật đổi chỗ mỗi ván. Có đêm loa gọi điểm danh: cả nhóm phải vào đúng phòng và ngồi xuống trước khi hết giờ. Có đêm tủ điện thiếu bình, phải đi tìm rồi khiêng về.
+- **Câu đố cần nói chuyện với nhau.** Sơ đồ của tủ điện này dán ở tủ kia. Hai người đọc cho nhau rồi cùng gạt.
+- **Con quỷ nghe được mic của bạn.** Nói to hay chạy đều kéo nó tới. Trốn tủ, gầm bàn, sau rèm, rồi nín thở. Dùng mãi một chỗ thì nó sẽ nhớ.
+- **Ba lối ra.** Cổng trước, rào sau, và một cách để câu chuyện thật sự kết thúc.
+- **Bốn mức độ khó**, từ *Học sinh mới* tới *Ác mộng*. Chơi một mình thì câu đố tự đổi cho vừa sức.
+- **Năm mức đồ họa**, có mức cho máy dùng card onboard.
+
+## Tải và chơi
+
+1. Tải [**TayHORROR.zip**](../../releases/latest/download/TayHORROR.zip).
+2. **Giải nén cả thư mục**. File `.dll` phải nằm cạnh file exe.
+3. Mở `TayHORROR.exe`. Nên đeo tai nghe.
+
+Chỉ cần tải một lần. Mỗi lần mở, game tự tìm và cài bản mới.
+
+> [!NOTE]
+> Windows có thể hiện *"Windows protected your PC"* vì game chưa có chữ ký số. Nếu bạn tải từ đúng trang này thì bấm **More info > Run anyway**. Mã SHA-256 để đối chiếu nằm ở trang [Releases](../../releases/latest).
+
+> [!TIP]
+> Bấm W A S D mà không đi? Tắt Unikey hoặc EVKey (hay chuyển sang chữ E). Bộ gõ Telex nuốt mất mấy phím này.
+
+## Chơi cùng bạn
+
+1. Một người bấm **Chơi cùng bạn > Mở phòng**, để kiểu *Qua Internet*. Nên đặt mật khẩu.
+2. Gửi mã phòng 6 chữ cho bạn bè.
+3. Mọi người nhập mã, bấm **Vào**, rồi bấm **Sẵn sàng**.
+
+Không phải mở cổng router. Ai chung Wi-Fi thì phòng tự hiện trong danh sách. Một số mạng 4G chặn kiểu nối thẳng này, khi đó đổi sang mạng khác hoặc dùng Radmin VPN.
+
+## Phím
+
+| Phím | Việc | Phím | Việc |
+|---|---|---|---|
+| `W` `A` `S` `D` | Đi | `F` | Đèn pin |
+| `Shift` | Chạy | `G` | Đèn chớp |
+| `Ctrl` | Nín thở | `B` | Thay pin |
+| `E` | Dùng, nhặt, mở cửa | `Q` | Ném đá |
+| `R` | Đọc | `X` | Chèn cửa |
+| `C` | Trốn | `J` | Sổ tay |
+| `T` | Giữ để nói | `H` | Dẫn đường |
+| `N` | Đổi kiểu mic | `F11` | Toàn màn hình |
+
+Đổi phím được trong Cài đặt. Có hỗ trợ tay cầm.
+
+## Cảnh báo nội dung
+
+Game có hình ảnh nhấp nháy, cảnh hù dọa, có nhắc tới áp lực học hành và cái chết của một học sinh. Có thể giảm nhấp nháy và rung trong Cài đặt. Câu chuyện, ngôi trường và mọi nhân vật đều hư cấu.
+
+Nếu bạn hoặc ai đó quanh bạn đang kiệt sức vì chuyện học, hãy nói với một người mà bạn tin. Ở Việt Nam có thể gọi **111**, tổng đài quốc gia bảo vệ trẻ em, miễn phí và trực suốt ngày đêm.
+
+## Báo lỗi
+
+Gặp lỗi thì mở một [Issue](../../issues), ghi số bản (ở góc màn hình lúc mở game), máy đang dùng và lúc đó bạn đang làm gì.
+
+## Ghi công
+
+Dựng bằng [Godot Engine](https://godotengine.org). Nhân vật làm bằng Blender. Texture tường, gạch, bê tông từ [Poly Haven](https://polyhaven.com) (CC0). Giấy phép của các thành phần bên thứ ba nằm trong [GIAY-PHEP.txt](GIAY-PHEP.txt).
+
+Trang này chỉ có bản chơi, không kèm mã nguồn.
+
+---
+
+<sub>**English:** TayHoRROR is a free 1–4 player co-op survival horror game set in an abandoned Vietnamese school. Windows 64-bit, Vietnamese language only. Download the zip above, extract the whole folder and run `TayHORROR.exe`.</sub>
