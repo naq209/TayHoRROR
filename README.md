@@ -21,33 +21,34 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 
 | | |
 |---|---|
-| ![Sân trong ban đêm ở mức đồ họa Điện ảnh](anh/dien-anh-san.jpg) | ![Con quỷ cuối hành lang ở mức đồ họa Điện ảnh](anh/dien-anh-quy.jpg) |
+| ![Sân trong ban đêm ở mức đồ họa Điện ảnh](anh/dien-anh-san.jpg) | ![Con quỷ giữa hành lang, phía sau có thứ gì treo ngược](anh/treo-nguoc.jpg) |
 | ![Đống đổ nát giữa sân trường](anh/san-truong.jpg) | ![Cầm viên đá, ngắm chỗ ném để dụ quỷ](anh/nem-da.jpg) |
 | ![Bạn bị nhốt sau song sắt ở phòng kỷ luật](anh/phong-ky-luat.jpg) | ![Kho hồ sơ trong tòa hiệu bộ](anh/kho-ho-so.jpg) |
 | ![Con quỷ trong ánh đèn pin](anh/quy.jpg) | ![Phòng học từng bị cháy](anh/phong-chay.jpg) |
-| ![Lê Anh Đức đứng giữa hành lang](anh/le-anh-duc.jpg) | ![Cầu thang lên tầng 2](anh/cau-thang.jpg) |
+| ![Lò Anh Đức đứng giữa hành lang](anh/lo-anh-duc.jpg) | ![Cầu thang lên tầng 2](anh/cau-thang.jpg) |
 | ![Điểm danh giữa đêm](anh/diem-danh.jpg) | ![Câu đố tủ điện cho hai người](anh/cau-do-tu-dien.jpg) |
 | ![Bùa Dương Tộc Mần ngay trong cổng](anh/bua-duong-toc-man.png) | ![Bùa đã dán lên cửa A304](anh/a304.png) |
 
-## Mới trong bản 1.9.0
+## Mới trong bản 1.9.1
 
-- **Quỷ lần theo tiếng chân.** Giữ Ctrl để đi chậm, thả ra để đi bộ hoặc giữ Shift để chạy. Tầm nghe cơ bản lần lượt là 2, 7 và 18 m. Nếu chỉ nghe tiếng, quỷ sẽ tìm quanh nơi bạn vừa đi qua.
-- **Bùa Dương Tộc Mần.** Trong đêm của Minh, nhấn E nhặt bùa ngay trong cổng. Bất kỳ ai trong đội cũng có thể nhấn E dán bùa lên cửa A304 ở tầng 3. Minh bị giữ chân 60 giây rồi ngã xuống 3 giây.
-- **Chuông trấn.** Nhặt ngoài cửa A101. Khi thấy Minh trong vòng 9 m, nhấn K để làm choáng 5 giây. Cả đội chỉ dùng mỗi món một lần.
-- Cảnh bị bắt chuyển nhanh sang cận mặt. Bật giảm chuyển động nếu bạn muốn tránh cú hù này.
+- **Hai con quỷ có khuôn mặt mới.** Bành Minh Quang cháy nửa mặt, kính gọng đen vỡ. Lò Anh Đức bầm dập, kính gọng trong gãy đôi. Lại gần mới thấy hết, nếu bạn dám.
+- **Đừng tin thứ đang treo trên trần.**
+- Cải thiện trải nghiệm và sửa lỗi.
 
 ## Có gì trong game
 
-- **Hai con quỷ, hai câu chuyện.** *Đêm của Quang Nhật Minh* là tìm đồ, mở cổng, giải câu đố. *Đêm của Lê Anh Đức* chơi khác hẳn: nó chỉ ghim một người mỗi lúc, càng ghim lâu càng nhanh. Xé một trang sổ nói xấu là nó quay sang bạn, nên xé đúng lúc thì cứu được đồng đội. Có hai kết thúc.
+- **Hai con quỷ, hai câu chuyện.** *Đêm của Bành Minh Quang* là tìm đồ, mở cổng, giải câu đố. *Đêm của Lò Anh Đức* chơi khác hẳn: nó chỉ ghim một người mỗi lúc, càng ghim lâu càng nhanh. Xé một trang sổ nói xấu là nó quay sang bạn, nên xé đúng lúc thì cứu được đồng đội. Có hai kết thúc.
 - **Bốn tầng lầu.** Cầu thang ở hai đầu mỗi dãy, cầu nối giữa các dãy trên cao. Tầng trên tối hơn, nhiều đồ hơn, và nó cũng biết leo cầu thang.
 - **Mỗi đêm một kiểu.** Đồ vật đổi chỗ mỗi ván. Có đêm loa gọi điểm danh: cả nhóm phải vào đúng phòng và ngồi xuống trước khi hết giờ. Có đêm tủ điện thiếu bình, phải đi tìm rồi khiêng về. Có đêm gió cuốn hết đồ ra bốn góc sân.
 - **Cả ngôi trường là chỗ chơi.** Ba dãy lớp, tòa hiệu bộ, sân lớn, sân bóng, sân sau đều có thứ phải tìm. Nấp sau mảng tường đổ, chui ống cống, tránh giẫm lên kính vỡ.
+- **Quỷ lần theo tiếng chân.** Đi chậm, đi bộ hay chạy thì tầm nghe cơ bản lần lượt là 2, 7 và 18 m. Nếu chỉ nghe tiếng, nó sẽ tìm quanh nơi bạn vừa đi qua.
+- **Bùa và chuông trong đêm của Quang.** Nhặt Bùa Dương Tộc Mần ngay trong cổng, dán lên cửa A304 ở tầng 3 để giữ chân Quang 60 giây. Chuông trấn ngoài cửa A101 làm nó choáng 5 giây khi bạn thấy nó trong vòng 9 m. Mỗi món dùng một lần cho cả đội.
 - **Dụ quỷ đi chỗ khác.** Nhặt gạch đá, ngắm rồi ném: nó mò tới đúng chỗ đá rơi. Đánh trống trường hay gõ kẻng thì nó chạy tới từ bất cứ đâu, nên đánh xong phải đi ngay.
 - **Cứu bạn bị bắt.** Lần đầu bị bắt, bạn bị nhốt ở phòng kỷ luật trong tòa hiệu bộ. Đồng đội phải tìm chùm chìa rồi tới mở khóa. Đập cửa thì bạn bè nghe, mà con quỷ cũng nghe. Bị bắt lần hai là hết.
 - **Mỗi đêm nó một tính nết.** Thính tai, tinh mắt, hay rình hoặc nóng nảy. Tự nhận ra, hoặc tìm sổ trực đêm trong phòng hiệu trưởng.
 - **Câu đố cần nói chuyện với nhau.** Sơ đồ của tủ điện này dán ở tủ kia. Hai người đọc cho nhau rồi cùng gạt.
 - **Con quỷ nghe được mic của bạn.** Nói to hay chạy đều kéo nó tới. Trốn tủ, gầm bàn, sau rèm, trong ống cống, rồi nín thở. Dùng mãi một chỗ thì nó sẽ nhớ.
-- **Ba lối ra trong đêm của Minh.** Cổng trước, rào sau, và một cách để câu chuyện thật sự kết thúc.
+- **Ba lối ra trong đêm của Quang.** Cổng trước, rào sau, và một cách để câu chuyện thật sự kết thúc.
 - **Bốn mức độ khó**, từ *Học sinh mới* tới *Ác mộng*. Chơi một mình thì câu đố tự đổi cho vừa sức.
 - **Sáu mức đồ họa**, có mức cho máy dùng card onboard. Mức *Điện ảnh* dành cho card rời khỏe (RTX 2060 trở lên hoặc tương đương): sương bắt ánh đèn pin, sàn ướt soi bóng, bóng đổ mềm.
 
@@ -67,7 +68,7 @@ Chỉ cần tải một lần. Mỗi lần mở, game tự tìm và cài bản m
 
 ## Chơi cùng bạn
 
-Cả nhóm cần cập nhật lên **1.9.0** để chơi cùng nhau. Muốn chơi trên máy chủ chung, chọn **Chơi cùng bạn → Vào phòng máy chủ** rồi bấm **Sẵn sàng**. Để mở phòng riêng, làm theo các bước dưới đây.
+Cả nhóm cần dùng cùng một bản, nên mở game một lần cho nó tự cập nhật trước khi hẹn nhau. Muốn chơi trên máy chủ chung, chọn **Chơi cùng bạn → Vào phòng máy chủ** rồi bấm **Sẵn sàng**. Để mở phòng riêng, làm theo các bước dưới đây.
 
 1. Một người bấm **Chơi cùng bạn > Mở phòng**, để kiểu *Qua Internet*. Nên đặt mật khẩu.
 2. Gửi mã phòng 6 chữ cho bạn bè.
