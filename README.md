@@ -29,7 +29,7 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 | ![Điểm danh giữa đêm](anh/diem-danh.jpg) | ![Câu đố tủ điện cho hai người](anh/cau-do-tu-dien.jpg) |
 | ![Bùa Dương Tộc Mần ngay trong cổng](anh/bua-duong-toc-man.png) | ![Bùa đã dán lên cửa A304](anh/a304.png) |
 
-## Mới trong bản 1.10.0
+## Mới trong bản 1.10
 
 - **Sổ Hai Ten.** Đêm nào Quang cũng ngồi viết tên cả nhóm vào một cuốn sổ. Lần theo tiếng bút để tìm nó: gạch tên thì thoát được đêm nay, còn muốn yên hẳn thì phải đốt. Có ba kết và danh hiệu riêng.
 - **Bổ sung cốt truyện.** Đốt được sổ thì có phim kết kể nốt chuyện của Quang.
@@ -38,7 +38,7 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 - Cải thiện trải nghiệm và sửa lỗi.
 
 > [!IMPORTANT]
-> Bản 1.10.0 không vào chung phòng với bản 1.9, nên cả nhóm mở game cho nó tự cập nhật trước. Bản tự cập nhật sẽ tự tải thêm phim kết (chừng 20 MB) sau khi vào menu. Phim mở đầu sẽ có ở bản sau.
+> Bản 1.10 không vào chung phòng với bản 1.9, nên cả nhóm mở game cho nó tự cập nhật trước. Bản tự cập nhật sẽ tự tải thêm phim kết (chừng 20 MB) sau khi vào menu. Phim mở đầu sẽ có ở bản sau.
 
 ## Có gì trong game
 
