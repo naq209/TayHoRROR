@@ -35,6 +35,7 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 - **Bổ sung cốt truyện.** Đốt được sổ thì có phim kết kể nốt chuyện của Quang.
 - **Bốn sinh viên.** Nhóm có bốn nhân vật, ai vào phòng trước nhận nhân vật trước.
 - **Trường tối hơn, đèn pin có pin.** Tắt đèn thì chỉ thấy lờ mờ. Một cục pin dùng được chừng ba phút, hết pin thì đèn không bật lên được, phải thay pin hoặc tìm pin quanh trường.
+- **Kiểm tra cập nhật ngay trong game** (1.10.2). Nút ở menu chính: có bản mới thì tải về luôn lúc đang mở game, xong bấm Khởi động lại.
 - Cải thiện trải nghiệm và sửa lỗi.
 
 > [!IMPORTANT]
