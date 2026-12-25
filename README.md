@@ -31,6 +31,17 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 | ![Điểm danh giữa đêm](anh/diem-danh.jpg) | ![Câu đố tủ điện cho hai người](anh/cau-do-tu-dien.jpg) |
 | ![Bùa Dương Tộc Mần ngay trong cổng](anh/bua-duong-toc-man.png) | ![Bùa đã dán lên cửa A304](anh/a304.png) |
 
+## Mới trong bản 1.11
+
+- **Im lặng là dấu hiệu.** Khi nó tới gần mà bạn chưa thấy, mưa, gió và nhạc nền tắt hẳn. Nhưng đôi khi trường im lặng mà chẳng có gì cả.
+- **Tiếng chân khó đoán hơn.** Khuất tường thì chỉ đoán được hướng, khác tầng thì chỉ biết nó ở trên hay dưới. Thỉnh thoảng có tiếng cửa đập, tiếng kéo lê ở đâu đó.
+- **Lon, chai trên sàn.** Đi bộ hay chạy mà đá trúng là kêu, nó ở gần sẽ mò tới. Đi chậm thì bước qua được, bật đèn pin thì dễ thấy.
+- **Nó không đi đường thẳng nữa.** Khuất mắt cả nhóm một lúc là nó có thể đã ở chỗ khác. Trốn xong chui ra cũng không biết nó vừa đi hướng nào.
+- Cải thiện trải nghiệm và sửa lỗi.
+
+> [!IMPORTANT]
+> Bản 1.11 không vào chung phòng với bản 1.10, nên cả nhóm mở game cho nó tự cập nhật trước.
+
 ## Mới trong bản 1.10
 
 - **Sổ Hai Ten.** Đêm nào Quang cũng ngồi viết tên cả nhóm vào một cuốn sổ. Lần theo tiếng bút để tìm nó: gạch tên thì thoát được đêm nay, còn muốn yên hẳn thì phải đốt. Có ba kết và danh hiệu riêng.
@@ -41,8 +52,6 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 - **Bản cho Mac (thử nghiệm, 1.10.2).** Mac chip Apple và chip Intel, chơi chung phòng với bản Windows. Chưa được thử trên máy Mac thật, gặp lỗi thì báo lại.
 - Cải thiện trải nghiệm và sửa lỗi.
 
-> [!IMPORTANT]
-> Bản 1.10 không vào chung phòng với bản 1.9, nên cả nhóm mở game cho nó tự cập nhật trước. Bản tự cập nhật sẽ tự tải thêm phim kết (chừng 20 MB) sau khi vào menu. Phim mở đầu sẽ có ở bản sau.
 
 ## Có gì trong game
 
