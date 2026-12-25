@@ -7,8 +7,10 @@
 **Game kinh dị sinh tồn trong một ngôi trường Việt Nam bỏ hoang. Chơi một mình hoặc nhóm tới 4 người.**
 
 [![Tải game](https://img.shields.io/badge/T%E1%BA%A2I_GAME-Windows-b3261e?style=for-the-badge)](../../releases/latest/download/TayHORROR.zip)
+[![Tải bản Mac](https://img.shields.io/badge/T%E1%BA%A2I_GAME-Mac_%28th%E1%BB%AD_nghi%E1%BB%87m%29-6b6b6b?style=for-the-badge)](../../releases/latest/download/TayHORROR-Mac.zip)
 
 ![Nền tảng](https://img.shields.io/badge/Windows-64--bit-555)
+![Mac](https://img.shields.io/badge/macOS-11%2B-555)
 ![Người chơi](https://img.shields.io/badge/ng%C6%B0%E1%BB%9Di_ch%C6%A1i-1--4-555)
 ![Ngôn ngữ](https://img.shields.io/badge/ti%E1%BA%BFng_Vi%E1%BB%87t-555)
 ![Giá](https://img.shields.io/badge/mi%E1%BB%85n_ph%C3%AD-555)
@@ -36,6 +38,7 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 - **Bốn sinh viên.** Nhóm có bốn nhân vật, ai vào phòng trước nhận nhân vật trước.
 - **Trường tối hơn, đèn pin có pin.** Tắt đèn thì chỉ thấy lờ mờ. Một cục pin dùng được chừng ba phút, hết pin thì đèn không bật lên được, phải thay pin hoặc tìm pin quanh trường.
 - **Kiểm tra cập nhật ngay trong game** (1.10.2). Nút ở menu chính: có bản mới thì tải về luôn lúc đang mở game, xong bấm Khởi động lại.
+- **Bản cho Mac (thử nghiệm, 1.10.2).** Mac chip Apple và chip Intel, chơi chung phòng với bản Windows. Chưa được thử trên máy Mac thật, gặp lỗi thì báo lại.
 - Cải thiện trải nghiệm và sửa lỗi.
 
 > [!IMPORTANT]
@@ -71,6 +74,14 @@ Chỉ cần tải một lần. Mỗi lần mở, game tự tìm và cài bản m
 
 > [!TIP]
 > Bấm W A S D mà không đi? Tắt Unikey hoặc EVKey (hay chuyển sang chữ E). Bộ gõ Telex nuốt mất mấy phím này.
+
+### Trên Mac (thử nghiệm)
+
+1. Tải [**TayHORROR-Mac.zip**](../../releases/latest/download/TayHORROR-Mac.zip), giải nén ra một thư mục `TayHORROR`.
+2. Mở `TayHoRROR.app`. Lần đầu macOS sẽ chặn vì app chưa đăng ký với Apple: vào **Cài đặt hệ thống > Quyền riêng tư & Bảo mật**, kéo xuống bấm **Vẫn mở** (Open Anyway), rồi mở lại.
+3. Game hỏi mic thì cho phép để nói chuyện với đồng đội.
+
+Nếu macOS báo app *"bị hỏng"*, mở Terminal, gõ `xattr -cr ` (có dấu cách) rồi kéo `TayHoRROR.app` vào cửa sổ, nhấn Enter. Bấm W A S D mà không đi thì chuyển bàn phím sang **ABC**.
 
 ## Chơi cùng bạn
 
