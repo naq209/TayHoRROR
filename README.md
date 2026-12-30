@@ -6,11 +6,15 @@
 
 **Game kinh dị sinh tồn trong một ngôi trường Việt Nam bỏ hoang. Chơi một mình hoặc nhóm tới 4 người.**
 
-[![Tải game](https://img.shields.io/badge/T%E1%BA%A2I_GAME-Windows-b3261e?style=for-the-badge)](../../releases/latest/download/TayHORROR.zip)
-[![Tải bản Mac](https://img.shields.io/badge/T%E1%BA%A2I_GAME-Mac_%28th%E1%BB%AD_nghi%E1%BB%87m%29-6b6b6b?style=for-the-badge)](../../releases/latest/download/TayHORROR-Mac.zip)
+[![Tải game](https://img.shields.io/badge/T%E1%BA%A2I_GAME-Windows-b3261e?style=for-the-badge)](../../releases/latest/download/TayHORROR-windows.zip)
+[![Tải bản Mac](https://img.shields.io/badge/T%E1%BA%A2I_GAME-Mac_%28th%E1%BB%AD_nghi%E1%BB%87m%29-6b6b6b?style=for-the-badge)](../../releases/latest/download/TayHORROR-mac.zip)
+[![Tải bản Android](https://img.shields.io/badge/T%E1%BA%A2I_GAME-Android_%28th%E1%BB%AD_nghi%E1%BB%87m%29-3c7a3c?style=for-the-badge)](../../releases/latest/download/TayHORROR-android.apk)
+[![Tải bản iPhone](https://img.shields.io/badge/T%E1%BA%A2I_GAME-iPhone_%28th%E1%BB%AD_nghi%E1%BB%87m%29-6b6b6b?style=for-the-badge)](../../releases/latest/download/TayHORROR-ios.ipa)
 
 ![Nền tảng](https://img.shields.io/badge/Windows-64--bit-555)
 ![Mac](https://img.shields.io/badge/macOS-11%2B-555)
+![Android](https://img.shields.io/badge/Android-7.0%2B-555)
+![iPhone](https://img.shields.io/badge/iOS-15%2B-555)
 ![Người chơi](https://img.shields.io/badge/ng%C6%B0%E1%BB%9Di_ch%C6%A1i-1--4-555)
 ![Ngôn ngữ](https://img.shields.io/badge/ti%E1%BA%BFng_Vi%E1%BB%87t-555)
 ![Giá](https://img.shields.io/badge/mi%E1%BB%85n_ph%C3%AD-555)
@@ -72,7 +76,7 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 
 ## Tải và chơi
 
-1. Tải [**TayHORROR.zip**](../../releases/latest/download/TayHORROR.zip).
+1. Tải [**TayHORROR-windows.zip**](../../releases/latest/download/TayHORROR-windows.zip).
 2. Giải nén. Bên trong là **một thư mục `TayHORROR`**, để ở đâu cũng được, nhưng đừng tách các file trong đó ra.
 3. Mở `TayHORROR.exe` trong thư mục. Nên đeo tai nghe.
 
@@ -86,11 +90,31 @@ Chỉ cần tải một lần. Mỗi lần mở, game tự tìm và cài bản m
 
 ### Trên Mac (thử nghiệm)
 
-1. Tải [**TayHORROR-Mac.zip**](../../releases/latest/download/TayHORROR-Mac.zip), giải nén ra một thư mục `TayHORROR`.
+1. Tải [**TayHORROR-mac.zip**](../../releases/latest/download/TayHORROR-mac.zip), giải nén ra một thư mục `TayHORROR`.
 2. Mở `TayHoRROR.app`. Lần đầu macOS sẽ chặn vì app chưa đăng ký với Apple: vào **Cài đặt hệ thống > Quyền riêng tư & Bảo mật**, kéo xuống bấm **Vẫn mở** (Open Anyway), rồi mở lại.
 3. Game hỏi mic thì cho phép để nói chuyện với đồng đội.
 
 Nếu macOS báo app *"bị hỏng"*, mở Terminal, gõ `xattr -cr ` (có dấu cách) rồi kéo `TayHoRROR.app` vào cửa sổ, nhấn Enter. Bấm W A S D mà không đi thì chuyển bàn phím sang **ABC**.
+
+### Trên Android (thử nghiệm)
+
+Máy Android 7.0 trở lên, kể cả máy 32-bit đời cũ. Mới thử trên máy giả lập, chưa thử trên máy thật, gặp lỗi thì [báo lại](../../issues).
+
+1. Tải [**TayHORROR-android.apk**](../../releases/latest/download/TayHORROR-android.apk) bằng điện thoại, bấm vào file.
+2. Máy hỏi thì cho phép *cài ứng dụng không rõ nguồn gốc* rồi bấm **Cài đặt**. Play Protect cảnh báo thì bấm **Thông tin thêm > Vẫn cài đặt**, vì game chưa đăng ký với Google.
+
+### Trên iPhone, iPad (thử nghiệm)
+
+Máy iOS 15 trở lên. File `.ipa` chưa ký nên iPhone không cho cài thẳng, phải ký bằng Apple ID của chính bạn.
+
+1. Tải [**TayHORROR-ios.ipa**](../../releases/latest/download/TayHORROR-ios.ipa) về máy tính, cài [Sideloadly](https://sideloadly.io).
+2. Cắm iPhone vào, kéo file `.ipa` vào Sideloadly, nhập Apple ID, bấm **Start**. Nên dùng một Apple ID phụ.
+3. Trên iPhone, bật **Cài đặt > Quyền riêng tư và bảo mật > Chế độ nhà phát triển** (iOS 16 trở lên), rồi vào **Cài đặt chung > VPN và quản lý thiết bị**, bấm vào Apple ID của bạn và chọn **Tin cậy**.
+
+Apple ID miễn phí thì 7 ngày phải ký lại một lần. Ký lại mà không xóa game thì cài đặt còn nguyên.
+
+> [!NOTE]
+> Điện thoại và máy tính vào chung một phòng được. Nút cảm ứng đổi được chỗ, cỡ và độ mờ trong **Cài đặt > Nút cảm ứng**. Bản điện thoại không tự cập nhật: có bản mới thì tải file mới cài đè lên. Android 32-bit không vào được phòng bằng mã 6 chữ, dùng **Vào phòng máy chủ**.
 
 ## Chơi cùng bạn
 
