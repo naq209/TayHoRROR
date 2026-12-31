@@ -41,6 +41,8 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 - **Tiếng chân khó đoán hơn.** Khuất tường thì chỉ đoán được hướng, khác tầng thì chỉ biết nó ở trên hay dưới. Thỉnh thoảng có tiếng cửa đập, tiếng kéo lê ở đâu đó.
 - **Lon, chai trên sàn.** Đi bộ hay chạy mà đá trúng là kêu, nó ở gần sẽ mò tới. Đi chậm thì bước qua được, bật đèn pin thì dễ thấy.
 - **Nó không đi đường thẳng nữa.** Khuất mắt cả nhóm một lúc là nó có thể đã ở chỗ khác. Trốn xong chui ra cũng không biết nó vừa đi hướng nào.
+- **Thấy đồng đội cúi, ngẩng đầu** (1.11.5). Bạn nhìn đi đâu thì đầu và đèn pin của bạn chúc theo, cả nhóm đều thấy.
+- **iPhone và Android tự cập nhật** (1.11.5). Mỗi lần mở, game chỉ tải phần đã đổi.
 - Cải thiện trải nghiệm và sửa lỗi.
 
 > [!IMPORTANT]
@@ -114,7 +116,7 @@ Máy iOS 15 trở lên. File `.ipa` chưa ký nên iPhone không cho cài thẳn
 Apple ID miễn phí thì 7 ngày phải ký lại một lần. Ký lại mà không xóa game thì cài đặt còn nguyên.
 
 > [!NOTE]
-> Điện thoại và máy tính vào chung một phòng được. Nút cảm ứng đổi được chỗ, cỡ và độ mờ trong **Cài đặt > Nút cảm ứng**. Bản điện thoại không tự cập nhật: có bản mới thì tải file mới cài đè lên. Android 32-bit không vào được phòng bằng mã 6 chữ, dùng **Vào phòng máy chủ**.
+> Điện thoại và máy tính vào chung một phòng được. Nút cảm ứng đổi được chỗ, cỡ và độ mờ trong **Cài đặt > Nút cảm ứng**. Từ bản 1.11.5, mở game là tự cập nhật. Đang dùng bản cũ hơn thì tải file mới cài đè lên một lần, đừng xóa bản cũ để giữ cài đặt. Android 32-bit không vào được phòng bằng mã 6 chữ, dùng **Vào phòng máy chủ**.
 
 ## Chơi cùng bạn
 
