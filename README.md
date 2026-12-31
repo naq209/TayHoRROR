@@ -35,6 +35,16 @@ Năm năm trước, trường Tây Hồ cháy trong một đêm thi cuối kỳ.
 | ![Điểm danh giữa đêm](anh/diem-danh.jpg) | ![Câu đố tủ điện cho hai người](anh/cau-do-tu-dien.jpg) |
 | ![Bùa Dương Tộc Mần ngay trong cổng](anh/bua-duong-toc-man.png) | ![Bùa đã dán lên cửa A304](anh/a304.png) |
 
+## Mới trong bản 1.12
+
+- **Cửa kính nhìn xuyên được.** Cửa sổ và cửa lớp là kính thật, có bụi, vệt nước và vết nứt. Nó đi ngoài hành lang là bạn thấy.
+- **Nó ngoái nhìn qua kính.** Đi ngang tấm kính, có lúc nó đứng sững rồi quay phắt đầu lại. Bị thấy thì có tiếng và dòng chữ báo. Nó chỉ nhớ chỗ bạn đứng đúng lúc đó: đổi chỗ thật êm hoặc trốn đi là thoát, còn khuất kịp trước khi đầu nó quay tới thì nó không thấy gì.
+- **Trường học thật hơn.** Gỗ, sơn rỉ, bàn ghế, tủ, cửa làm lại. Quần áo và rèm đung đưa theo chuyển động.
+- Cải thiện trải nghiệm và sửa lỗi.
+
+> [!NOTE]
+> Bản 1.12 vào chung phòng với bản 1.11 được. Cú ngoái nhìn có khi chủ phòng dùng bản 1.12.
+
 ## Mới trong bản 1.11
 
 - **Im lặng là dấu hiệu.** Khi nó tới gần mà bạn chưa thấy, mưa, gió và nhạc nền tắt hẳn. Nhưng đôi khi trường im lặng mà chẳng có gì cả.
